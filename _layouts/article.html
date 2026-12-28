@@ -21,7 +21,11 @@ layout: default
         </p>
         <h2 class="a--article-title text-2xl md:text-3xl font-black text-gray-900 leading-snug">{{ page.title }}</h2>
       </header>
-      {% if page.thumbnail %}
+      {% if page.final_video %}
+      <div class="mb-8">
+        {% include final-video.html %}
+      </div>
+      {% elsif page.thumbnail %}
       <img src="{{ page.thumbnail | relative_url }}" alt="" class="a--article-thumb w-full aspect-video object-cover bg-gray-50 border border-gray-200 rounded-lg mb-8">
       {% endif %}
       <div class="prose prose-gray max-w-none">
